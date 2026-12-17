@@ -1,0 +1,22 @@
+# compilacion y pruebas
+build/
+*.o
+docashh_pc
+
+# archivos que DoCashh crea al usarse
+log.txt
+error.log
+retroarch.log
+ajustes.txt
+ultimo.txt
+favoritos.txt
+pendientes.txt
+ra_docashh.cfg
+ra_continuar.cfg
+caratulas/
+
+# varios
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

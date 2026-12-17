@@ -1,0 +1,5 @@
+#!/bin/sh
+# Simula RetroArch en las pruebas: espera y, al recibir SIGTERM (pausa de DoCashh), "guarda" y sale.
+trap 'exit 0' TERM
+sleep 60 &
+wait

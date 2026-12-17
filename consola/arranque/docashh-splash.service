@@ -1,0 +1,15 @@
+[Unit]
+Description=DoCashh: pantalla de encendido
+DefaultDependencies=no
+After=systemd-remount-fs.service plymouth-start.service
+Before=emulationstation.service
+ConditionPathExists=/usr/local/share/docashh/splash.raw
+
+[Service]
+Type=oneshot
+ExecStartPre=-/bin/plymouth quit
+ExecStart=-/usr/local/bin/docashh-splash --splash /usr/local/share/docashh/splash.raw
+RemainAfterExit=yes
+
+[Install]
+WantedBy=sysinit.target

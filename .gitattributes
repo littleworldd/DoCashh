@@ -1,0 +1,21 @@
+* text=auto
+*.sh      text eol=lf
+*.service text eol=lf
+*.py      text eol=lf
+*.c       text eol=lf
+*.h       text eol=lf
+Makefile  text eol=lf
+pruebas/bin/retroarch text eol=lf
+*.ps1     text eol=crlf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.bmp binary
+*.raw binary
+*.wav binary
+*.ttf binary
+
+# estadisticas de lenguajes de GitHub: no contar la biblioteca de terceros
+src/dr_mp3.h linguist-vendored
+docs/** linguist-documentation
