@@ -1,4 +1,5 @@
 #!/bin/sh
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Arma build/DoCashh-v1.zip con la misma estructura que la carpeta "roms" de la consola:
 #   roms/ports/DoCashh.sh
 #   roms/ports/docashh/          (programa, assets, scripts y archivos de arranque)

@@ -1,4 +1,5 @@
-﻿# Borra de la R36S lo que solo usaba Minecraft 1.12.2 (Forge).
+﻿# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
+# Borra de la R36S lo que solo usaba Minecraft 1.12.2 (Forge).
 # Deja intacto todo lo que usan 1.7.10 y 1.7.10 Forge, tus mundos, mods y ajustes.
 
 param([string]$Consola = "192.168.1.11")   # IP de la consola R36S (Options > Enable Remote Services)

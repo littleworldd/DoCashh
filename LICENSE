@@ -1,21 +1,68 @@
-MIT License
+AVISO DE SOFTWARE PROPIETARIO: TODOS LOS DERECHOS RESERVADOS
 
-Copyright (c) 2026 Juan Pablo Caro
+DoCashh: interfaz propia para la consola R36S
+Copyright (c) 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Titularidad
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Este software, incluidos su código fuente, código compilado, documentación,
+diseño, interfaz, imágenes y demás archivos de este repositorio (en conjunto,
+"el Software"), salvo los elementos de terceros indicados en la sección 5, es
+obra de Juan Pablo Caro Carrasco y está protegido por la Ley N.° 17.336 de
+Propiedad Intelectual de Chile y por los tratados internacionales aplicables.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Este aviso reemplaza a cualquier licencia publicada anteriormente en este
+repositorio a partir de la fecha de su publicación.
+
+2. Repositorio público solo como portafolio
+
+Este repositorio es público únicamente para que el Software pueda ser visto
+como parte del portafolio profesional del autor. Que el repositorio sea
+público NO otorga ninguna licencia, permiso ni derecho de uso sobre el
+Software, ni de forma expresa ni implícita.
+
+3. Usos prohibidos
+
+Sin autorización previa y por escrito del titular, queda prohibido, en todo o
+en parte y por cualquier medio:
+
+  a) copiar o reproducir el Software;
+  b) modificarlo, adaptarlo, traducirlo o crear obras derivadas a partir de él;
+  c) usarlo con fines comerciales, instalarlo o ponerlo en funcionamiento;
+  d) distribuirlo, publicarlo o ponerlo a disposición de terceros;
+  e) sublicenciarlo, venderlo, arrendarlo o cederlo.
+
+4. Usos permitidos
+
+Solo se permite ver el Software y usar las funciones de GitHub sobre este
+repositorio en la medida en que lo exigen los Términos de Servicio de GitHub
+(por ejemplo, verlo en el navegador o crear un fork dentro de GitHub). Esos
+usos no otorgan ningún otro derecho: un fork no autoriza a usar, modificar ni
+distribuir el Software fuera de GitHub.
+
+5. Elementos de terceros
+
+Este aviso no se aplica a los siguientes componentes de terceros incluidos en
+el repositorio, que conservan su propia licencia (detalle en AVISOS.md):
+
+  - src/dr_mp3.h: dr_mp3, de David Reid (mackron/dr_libs). Dominio público
+    (Unlicense) o MIT-0, a elección.
+  - assets/fonts/Nunito-*.ttf: fuente Nunito, de The Nunito Project Authors.
+    SIL Open Font License 1.1 (assets/fonts/OFL-Nunito.txt).
+
+SDL2, ArkOS, EmulationStation, RetroArch y PortMaster son proyectos
+independientes que el Software usa pero no incluye. Los nombres de consolas,
+juegos y empresas (Nintendo, Sega, Sony, SNK, Steam, GOG, etc.) son marcas
+registradas de sus respectivos dueños, se mencionan solo para identificarlos
+y este aviso no otorga ningún derecho sobre ellos.
+
+6. Sin garantías
+
+El Software se entrega "TAL CUAL", sin garantías de ningún tipo, expresas o
+implícitas, incluidas, entre otras, las de comerciabilidad, idoneidad para un
+fin determinado y no infracción. En ningún caso el autor será responsable de
+reclamos, daños u otras responsabilidades que surjan del Software o de su uso.
+
+7. Contacto
+
+Para solicitar autorización escrita: https://github.com/littleworldd

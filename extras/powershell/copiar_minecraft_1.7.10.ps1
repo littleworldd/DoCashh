@@ -1,4 +1,5 @@
-﻿# Copia Minecraft Java 1.7.10 (de tu launcher oficial) al port de PortMaster en la R36S.
+﻿# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
+# Copia Minecraft Java 1.7.10 (de tu launcher oficial) al port de PortMaster en la R36S.
 # Copia solo lo que la 1.7.10 necesita y NUNCA reemplaza archivos que ya estan en la consola.
 
 param([string]$Consola = "192.168.1.11")   # IP de la consola R36S (Options > Enable Remote Services)

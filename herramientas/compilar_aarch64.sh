@@ -1,4 +1,5 @@
 #!/bin/sh
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Compila DoCashh para la R36S (aarch64, glibc 2.27 de ArkOS) desde un PC Linux x86_64.
 #
 # No hace falta un sysroot de ArkOS: se compila con zig (clang + glibc 2.27 incluidas)

@@ -1,4 +1,5 @@
-﻿# Copia Undertale (Steam o GOG) al port de PortMaster en la R36S.
+﻿# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
+# Copia Undertale (Steam o GOG) al port de PortMaster en la R36S.
 
 param([string]$Consola = "192.168.1.11")   # IP de la consola R36S (Options > Enable Remote Services)
 

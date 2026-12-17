@@ -1,4 +1,5 @@
 #!/bin/sh
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Genera las imagenes de arranque a partir de la pantalla final de la intro:
 #   consola/arranque/splash.raw        640x480 BGRA, la pinta docashh-splash.service en /dev/fb0
 #   consola/arranque/logo_docashh.bmp  640x480 BMP 24 bits, logo de u-boot (/boot/logo.bmp)
