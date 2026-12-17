@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 """Genera el fondo original de la intro de DoCashh (lirios vectoriales, 640x480).
 Uso: python3 generar_fondo.py salida.jpg"""
 import math, random, sys

@@ -1,4 +1,5 @@
 #!/bin/sh
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Recorre la interfaz con el arnes de pruebas integrado (DOCASHH_TEST) y guarda capturas
 # en docs/capturas. Corre en cualquier PC Linux sin pantalla (SDL_VIDEODRIVER=dummy).
 #

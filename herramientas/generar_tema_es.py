@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 """Genera el tema DoCashh para EmulationStation (ArkOS, R36S 640x480).
 Lo usa tambien DoCashh para el arte de cada consola (/roms/themes/DoCashh).
 Uso: python3 herramientas/generar_tema_es.py   (salida en build/tema/DoCashh)"""

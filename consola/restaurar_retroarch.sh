@@ -1,4 +1,5 @@
 #!/bin/bash
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Devuelve a tu retroarch.cfg normal los valores que DoCashh v1 (por error) dejo guardados.
 # Uso: bash /roms/ports/docashh/restaurar_retroarch.sh
 for CFG in /home/ark/.config/retroarch/retroarch.cfg /home/ark/.config/retroarch32/retroarch.cfg; do

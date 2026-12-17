@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 """Crea una carpeta "roms" de demostracion para probar DoCashh en el PC.
 
 Todo es inventado: nombres de juegos, caratulas (generadas aqui) y canciones (tonos

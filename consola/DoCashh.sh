@@ -1,4 +1,5 @@
 #!/bin/bash
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # Abre el menu DoCashh (version ya compilada para la R36S)
 DIR="$(cd "$(dirname "$0")" && pwd)/docashh"
 ES=/usr/bin/emulationstation/emulationstation.sh

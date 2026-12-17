@@ -1,4 +1,5 @@
 #!/bin/bash
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 # DoCashh - arranque directo y pantalla de encendido
 #
 #   bash /roms/ports/docashh/arranque_directo.sh activar

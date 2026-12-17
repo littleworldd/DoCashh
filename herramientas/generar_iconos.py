@@ -1,3 +1,4 @@
+# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 """Genera los iconos y graficos de la interfaz (assets/ui) desde SVG.
 Uso: python3 herramientas/generar_iconos.py"""
 import io, cairosvg

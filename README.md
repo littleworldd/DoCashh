@@ -10,7 +10,7 @@ Reemplaza el menú de EmulationStation de ArkOS por una interfaz moderna, animad
 ![Plataforma](https://img.shields.io/badge/R36S-ArkOS%20·%20aarch64-EC4899)
 ![Shell](https://img.shields.io/badge/Bash-systemd-4EAA25?logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-herramientas-3776AB?logo=python&logoColor=white)
-![Licencia MIT](https://img.shields.io/badge/licencia-MIT-7C3AED)
+[![Licencia: Todos los derechos reservados](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-red)](LICENSE)
 
 <img src="docs/demo.gif" alt="Demostración de DoCashh: intro animada, inicio, consolas y lista de juegos" width="560">
 
@@ -31,8 +31,9 @@ Reemplaza el menú de EmulationStation de ArkOS por una interfaz moderna, animad
 - [Compilación](#compilación)
 - [Pruebas automatizadas](#pruebas-automatizadas)
 - [Controles](#controles)
-- [Créditos y licencias](#créditos-y-licencias)
+- [Créditos de terceros](#créditos-de-terceros)
 - [Autor](#autor)
+- [Licencia](#licencia)
 
 ## ¿Qué es DoCashh?
 
@@ -193,6 +194,8 @@ DoCashh/
 
 ## Instalación en la consola
 
+> ⚠️ **Solo para uso autorizado.** Estas instrucciones documentan cómo se instala y compila el proyecto, pero no otorgan permiso para hacerlo. Instalar, compilar o usar DoCashh requiere autorización escrita del autor (ver [LICENSE](LICENSE)).
+
 > Requisitos: R36S (o un clon con el mismo hardware) con **ArkOS**, y acceso a la carpeta `roms` por red (Samba) o con la tarjeta SD en el PC.
 
 1. Descarga `DoCashh-v1.zip` desde **Releases**, o genéralo con `make paquete`.
@@ -207,6 +210,8 @@ DoCashh/
 La guía completa, con las salidas de emergencia, está en [docs/INSTALACION.md](docs/INSTALACION.md).
 
 ## Compilación
+
+> ⚠️ **Solo para uso autorizado.** Estas instrucciones documentan cómo se instala y compila el proyecto, pero no otorgan permiso para hacerlo. Instalar, compilar o usar DoCashh requiere autorización escrita del autor (ver [LICENSE](LICENSE)).
 
 ```sh
 # dependencias (Debian/Ubuntu)
@@ -247,9 +252,8 @@ Con `pruebas/bin/retroarch` y `pruebas/falso_aplay.sh` también se prueban el la
 | **SELECT + X** | — | Pausar o reanudar la música (ports de PC) |
 | **SELECT + arriba / abajo** | — | Volumen de la música (ports de PC) |
 
-## Créditos y licencias
+## Créditos de terceros
 
-- **DoCashh**: © 2026 Juan Pablo Caro, bajo licencia [MIT](LICENSE).
 - **dr_mp3**, de David Reid (mackron/dr_libs), basado en minimp3: dominio público o MIT-0.
 - **Nunito**, de The Nunito Project Authors: SIL Open Font License 1.1 (`assets/fonts/OFL-Nunito.txt`).
 - SDL2, ArkOS, EmulationStation, RetroArch y PortMaster son proyectos independientes. DoCashh los usa, pero **no** los incluye.
@@ -262,3 +266,11 @@ Detalle completo en [AVISOS.md](AVISOS.md).
 
 **Juan Pablo Caro**: diseño, programación y pruebas.
 GitHub: [@littleworldd](https://github.com/littleworldd)
+
+## Licencia
+
+© 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados.
+
+Este repositorio es público solo como portafolio: puedes ver el código, pero no copiarlo, modificarlo ni usarlo sin autorización escrita. Los componentes de terceros (dr_mp3 y la fuente Nunito) conservan su propia licencia. Detalles en [LICENSE](LICENSE) y [AVISOS.md](AVISOS.md).
+
+Contacto: [@littleworldd](https://github.com/littleworldd)

@@ -1,8 +1,9 @@
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 #define _GNU_SOURCE
 /*
  * DoCashh - interfaz propia para la consola R36S (ArkOS)
- * Copyright (c) 2026 Juan Pablo Caro
- * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados.
+ * SPDX-License-Identifier: LicenseRef-Propietario (ver LICENSE)
  *
  * C99 + SDL2 (SDL2_image, SDL2_ttf, SDL2_mixer). Pantalla 640x480, aarch64.
  *

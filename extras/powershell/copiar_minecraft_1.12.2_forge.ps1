@@ -1,4 +1,5 @@
-﻿# Copia Minecraft Java 1.12.2 + Forge 14.23.5.2860 (de tu launcher oficial) al port de PortMaster en la R36S.
+﻿# © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
+# Copia Minecraft Java 1.12.2 + Forge 14.23.5.2860 (de tu launcher oficial) al port de PortMaster en la R36S.
 # Copia solo lo necesario y NUNCA reemplaza archivos que ya estan en la consola.
 
 param([string]$Consola = "192.168.1.11")   # IP de la consola R36S (Options > Enable Remote Services)

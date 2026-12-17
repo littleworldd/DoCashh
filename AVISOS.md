@@ -7,7 +7,7 @@
 | dr_mp3 v0.7.5 | `src/dr_mp3.h` | David Reid ([mackron/dr_libs](https://github.com/mackron/dr_libs)), basado en minimp3 de lieff | Dominio público (Unlicense) o MIT-0, a elección |
 | Nunito (Bold, ExtraBold, Black) | `assets/fonts/` | The Nunito Project Authors ([googlefonts/nunito](https://github.com/googlefonts/nunito)) | SIL Open Font License 1.1 (`assets/fonts/OFL-Nunito.txt`) |
 
-Todo lo demás (código, íconos, fondos, efectos de sonido, tema de EmulationStation, imágenes de arranque y datos de demostración) es obra original del autor y está bajo la licencia MIT del repositorio. Los gráficos se generan con los scripts de `herramientas/`.
+Todo lo demás (código, íconos, fondos, efectos de sonido, tema de EmulationStation, imágenes de arranque y datos de demostración) es obra original de Juan Pablo Caro Carrasco y está protegido por el aviso de [LICENSE](LICENSE): todos los derechos reservados. Los gráficos se generan con los scripts de `herramientas/`.
 
 ## Software que DoCashh usa pero no incluye
 
